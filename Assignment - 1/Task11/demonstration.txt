@@ -1,0 +1,4 @@
+600 cameras: 2.4 Gbit/s
+Raw video per day: 25.92 TB
+2400 cameras: 9.6 Gbit/s
+Raw video per day: 103.68 TB

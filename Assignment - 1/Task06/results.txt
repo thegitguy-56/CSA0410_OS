@@ -1,0 +1,8 @@
+job A: exited with status 0
+job B: exited with status 7
+job C: killed by signal 9
+    PID    PPID STAT CMD
+     94      58 S    ./no_wait
+     96      94 Z    [true] <defunct>
+     97      94 Z    [sh] <defunct>
+     98      94 Z    [no_wait] <defunct>

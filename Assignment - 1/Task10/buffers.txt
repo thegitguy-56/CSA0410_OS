@@ -1,0 +1,9 @@
+buffer 8: 69 bytes, 10 reads
+buffer 8: 8192 bytes, 1025 reads
+buffer 8: 65536 bytes, 8193 reads
+buffer 64: 69 bytes, 3 reads
+buffer 64: 8192 bytes, 129 reads
+buffer 64: 65536 bytes, 1025 reads
+buffer 4096: 69 bytes, 2 reads
+buffer 4096: 8192 bytes, 3 reads
+buffer 4096: 65536 bytes, 17 reads
