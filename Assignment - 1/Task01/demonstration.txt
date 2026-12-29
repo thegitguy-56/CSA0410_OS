@@ -1,4 +1,0 @@
-Dedicated controller: total 3.3 ms, margin 1.7 ms
-Within budget
-Busy desktop: total 5.9 ms, margin -0.9 ms
-Deadline missed

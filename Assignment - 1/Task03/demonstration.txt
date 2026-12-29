@@ -1,4 +1,0 @@
-Monolithic app->kernel and driver->app
-Transitions in this model: 2
-Microkernel app->kernel->driver->kernel->app
-Transitions in this model: 4

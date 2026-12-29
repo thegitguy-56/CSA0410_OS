@@ -1,6 +1,0 @@
-Buffer 64 bytes
-lines 5, bytes 69, read() calls 3
-Buffer 8 bytes
-lines 5, bytes 69, read() calls 10
-Buffer 4096 bytes
-lines 5, bytes 69, read() calls 2

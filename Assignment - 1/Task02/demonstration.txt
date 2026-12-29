@@ -1,2 +1,0 @@
-Fixed groups: [16, 4] finish at 16
-Shared queue: [10, 10] finish at 10

@@ -1,4 +1,0 @@
-T101 issued ticket 1
-T101 existing ticket 1
-T102 issued ticket 2
-Tickets issued: 2

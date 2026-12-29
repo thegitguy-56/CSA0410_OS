@@ -1,2 +1,0 @@
-Payment sample: -rw------- (600)
-Owner can read: DEMO-REFERENCE

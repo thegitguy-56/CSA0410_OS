@@ -1,4 +1,0 @@
-Hazard at 1 us: wait 4999 us for next poll
-Hazard at 2500 us: wait 2500 us for next poll
-Hazard at 4999 us: wait 1 us for next poll
-Interrupt example: 5000 - 20 = 4980 us left
